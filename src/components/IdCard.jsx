@@ -474,7 +474,7 @@ export function IdCard() {
       <div className="idstage" ref={stageRef}>
         <canvas ref={canvasRef} aria-label="3D student ID card hanging from a lanyard. It drops in, untwists, and flips on a loop." />
       </div>
-      {reduced ? null : <p className="idtip">Move your mouse to tilt it.</p>}
+      {reduced ? null : <p className="idtip"><span className="tip-mouse">Move your mouse to tilt it.</span><span className="tip-touch">Swipe sideways on the card to tilt it.</span></p>}
     </div>
   );
 }

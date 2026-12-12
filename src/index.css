@@ -188,4 +188,24 @@ dialog::backdrop{background:rgba(24,32,58,.42)}
 dialog h2{font-size:2.5rem}dialog h3{font-size:1.4rem;margin:18px 0 4px}dialog p,dialog li{font-size:.95rem}
 .x{position:absolute;top:12px;right:12px;width:40px;height:40px;border-radius:50%;border:1px solid #D9DCE4;background:#fff;font-size:20px;cursor:pointer;color:#18203A}
 .todo{background:#FFF1AD;border-radius:10px;padding:8px 12px;font-size:13px}
+/* phone-only tweaks (laptop layout unaffected) */
+.tip-touch{display:none}
+@media(hover:none){.tip-mouse{display:none}.tip-touch{display:inline}}
+@media(max-width:800px){.sk{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:700px){.hero h1{justify-content:center}}
+@media(max-width:480px){
+.skp{padding:18px 16px}
+.skp .chips{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}
+.skp .chip{gap:8px;padding:8px 10px;font-size:13px;overflow-wrap:anywhere}
+.mark{width:36px;height:36px}.mark img{width:22px;height:22px}
+.passes{margin-right:36px}
+.tix{grid-template-columns:50px minmax(0,1fr)}
+.tix-no{font-size:1.9rem}
+.tix-top{flex-wrap:wrap;gap:6px 12px}
+}
+@media(max-width:360px){
+.skp{padding:16px 12px}
+.skp .chip{gap:6px;padding:8px;font-size:12px}
+.mark{width:30px;height:30px;border-radius:8px}.mark img{width:18px;height:18px}
+}
 @media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important;scroll-behavior:auto!important}.track{flex-wrap:wrap;white-space:normal}}
